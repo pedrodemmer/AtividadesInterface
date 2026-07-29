@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D04309D5-D2A2-4E76-9BBD-8C4E6288F617}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Atividades</RootNamespace>
+    <AssemblyName>Atividades</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Atividade01\Cachorro.cs" />
+    <Compile Include="Atividade01\Gato.cs" />
+    <Compile Include="Atividade01\IAnimal.cs" />
+    <Compile Include="Atividade01\Passaro.cs" />
+    <Compile Include="Atividade02\Circulo.cs" />
+    <Compile Include="Atividade02\IFormaGeometrica.cs" />
+    <Compile Include="Atividade02\Retangulo.cs" />
+    <Compile Include="Atividade02\Triangulo.cs" />
+    <Compile Include="Atividade03\IReprodutorMultimidia.cs" />
+    <Compile Include="Atividade03\PlayerMP3.cs" />
+    <Compile Include="Atividade03\PlayerStreaming.cs" />
+    <Compile Include="Atividade03\PlayerVideo.cs" />
+    <Compile Include="Atividade04\IProcessadorPagamento.cs" />
+    <Compile Include="Atividade04\ProcessadorBoleto.cs" />
+    <Compile Include="Atividade04\ProcessadorCartaoCreedito.cs" />
+    <Compile Include="Atividade04\ProcessadorPaypal.cs" />
+    <Compile Include="Atividade05\Aviao.cs" />
+    <Compile Include="Atividade05\Carro.cs" />
+    <Compile Include="Atividade05\ITransporte.cs" />
+    <Compile Include="Atividade05\Trem.cs" />
+    <Compile Include="Atividade06\INotificador.cs" />
+    <Compile Include="Atividade06\NotificadorEmail.cs" />
+    <Compile Include="Atividade06\NotificadorSMS.cs" />
+    <Compile Include="Atividade06\NotificadorWhatsApp.cs" />
+    <Compile Include="Atividade07\CarrinhosDeCompra.cs" />
+    <Compile Include="Atividade07\IFretavel.cs" />
+    <Compile Include="Atividade07\ProdutoEletronico.cs" />
+    <Compile Include="Atividade07\ProdutoLivro.cs" />
+    <Compile Include="Atividade07\ProdutoMovel.cs" />
+    <Compile Include="Atividade08\Dragoa.cs" />
+    <Compile Include="Atividade08\IAtacar.cs" />
+    <Compile Include="Atividade08\ICurar.cs" />
+    <Compile Include="Atividade08\IVoar.cs" />
+    <Compile Include="Atividade08\Mago.cs" />
+    <Compile Include="Atividade08\Paladino.cs" />
+    <Compile Include="Atividade09\ApiExterna.cs" />
+    <Compile Include="Atividade09\ArquivoTexto.cs" />
+    <Compile Include="Atividade09\BancodeDados.cs" />
+    <Compile Include="Atividade09\ExportadorCSV.cs" />
+    <Compile Include="Atividade09\ExportadorJSON.cs" />
+    <Compile Include="Atividade09\ExportadorPDF.cs" />
+    <Compile Include="Atividade09\IImportar.cs" />
+    <Compile Include="Atividade09\IExportar.cs" />
+    <Compile Include="Atividade09\Relatorio.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
